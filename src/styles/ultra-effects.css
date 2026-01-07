@@ -1,0 +1,562 @@
+/* ═══════════════════════════════════════════════════════════════════════════════ */
+/*                        ULTRA EXTREME VISUAL EFFECTS                             */
+/*                    The most advanced animations ever created                     */
+/* ═══════════════════════════════════════════════════════════════════════════════ */
+
+/* ═══════════════════ MORPHING BLOB BACKGROUNDS ═══════════════════ */
+.morphing-blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    animation: morphBlob 15s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.morphing-blob-1 {
+    width: 600px;
+    height: 600px;
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.15), rgba(236, 72, 153, 0.1));
+    top: -10%;
+    left: -5%;
+    animation-delay: 0s;
+}
+
+.morphing-blob-2 {
+    width: 500px;
+    height: 500px;
+    background: linear-gradient(45deg, rgba(6, 182, 212, 0.12), rgba(59, 130, 246, 0.1));
+    bottom: -10%;
+    right: -5%;
+    animation-delay: -5s;
+}
+
+.morphing-blob-3 {
+    width: 400px;
+    height: 400px;
+    background: linear-gradient(180deg, rgba(16, 185, 129, 0.1), rgba(6, 182, 212, 0.08));
+    top: 40%;
+    left: 60%;
+    animation-delay: -10s;
+}
+
+@keyframes morphBlob {
+
+    0%,
+    100% {
+        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        transform: translate(0, 0) rotate(0deg) scale(1);
+    }
+
+    25% {
+        border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+        transform: translate(20px, -30px) rotate(90deg) scale(1.1);
+    }
+
+    50% {
+        border-radius: 50% 60% 30% 60% / 30% 30% 70% 60%;
+        transform: translate(-10px, 20px) rotate(180deg) scale(0.95);
+    }
+
+    75% {
+        border-radius: 60% 40% 60% 30% / 70% 50% 40% 50%;
+        transform: translate(15px, 10px) rotate(270deg) scale(1.05);
+    }
+}
+
+/* ═══════════════════ PARALLAX DEPTH LAYERS ═══════════════════ */
+.parallax-container {
+    perspective: 1000px;
+    perspective-origin: center center;
+    overflow: hidden;
+}
+
+.parallax-layer-deep {
+    transform: translateZ(-200px) scale(1.2);
+    will-change: transform;
+}
+
+.parallax-layer-mid {
+    transform: translateZ(-100px) scale(1.1);
+    will-change: transform;
+}
+
+.parallax-layer-front {
+    transform: translateZ(0);
+    will-change: transform;
+}
+
+/* ═══════════════════ CURSOR GLOW EFFECT ═══════════════════ */
+.cursor-glow-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.cursor-glow {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(168, 85, 247, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+/* ═══════════════════ SCROLL-TRIGGERED ANIMATIONS ═══════════════════ */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-scale {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-scale.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-80px);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(80px);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Staggered delays for children */
+.stagger-children>*:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.stagger-children>*:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.stagger-children>*:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.stagger-children>*:nth-child(4) {
+    transition-delay: 0.4s;
+}
+
+.stagger-children>*:nth-child(5) {
+    transition-delay: 0.5s;
+}
+
+.stagger-children>*:nth-child(6) {
+    transition-delay: 0.6s;
+}
+
+.stagger-children>*:nth-child(7) {
+    transition-delay: 0.7s;
+}
+
+.stagger-children>*:nth-child(8) {
+    transition-delay: 0.8s;
+}
+
+.stagger-children>*:nth-child(9) {
+    transition-delay: 0.9s;
+}
+
+.stagger-children>*:nth-child(10) {
+    transition-delay: 1.0s;
+}
+
+/* ═══════════════════ MEGA 3D CARD EFFECTS ═══════════════════ */
+.mega-3d-card {
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    will-change: transform;
+}
+
+.mega-3d-card:hover {
+    transform: perspective(1000px) rotateX(5deg) rotateY(-5deg) translateZ(30px);
+}
+
+.mega-3d-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.1) 0%,
+            transparent 50%,
+            rgba(0, 0, 0, 0.1) 100%);
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.mega-3d-card:hover::before {
+    opacity: 1;
+}
+
+/* ═══════════════════ NEON GLOW PULSE ═══════════════════ */
+.neon-glow-pulse {
+    animation: neonPulse 2s ease-in-out infinite;
+}
+
+@keyframes neonPulse {
+
+    0%,
+    100% {
+        filter: drop-shadow(0 0 5px currentColor) drop-shadow(0 0 15px currentColor);
+    }
+
+    50% {
+        filter: drop-shadow(0 0 10px currentColor) drop-shadow(0 0 30px currentColor) drop-shadow(0 0 50px currentColor);
+    }
+}
+
+/* ═══════════════════ FLOATING PARTICLES ═══════════════════ */
+.floating-particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: rgba(168, 85, 247, 0.6);
+    border-radius: 50%;
+    animation: floatUp 8s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    0% {
+        opacity: 0;
+        transform: translateY(100vh) scale(0);
+    }
+
+    10% {
+        opacity: 1;
+        transform: translateY(90vh) scale(1);
+    }
+
+    90% {
+        opacity: 1;
+        transform: translateY(10vh) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(0) scale(0);
+    }
+}
+
+/* ═══════════════════ GLASSMORPHISM EXTREME ═══════════════════ */
+.glass-extreme {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(60px) saturate(250%);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1),
+        inset 0 -1px 0 rgba(0, 0, 0, 0.3),
+        0 0 0 1px rgba(255, 255, 255, 0.02);
+    position: relative;
+    overflow: hidden;
+}
+
+.glass-extreme::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+}
+
+/* ═══════════════════ TEXT REVEAL ANIMATION ═══════════════════ */
+.text-reveal {
+    overflow: hidden;
+}
+
+.text-reveal span {
+    display: inline-block;
+    animation: textRevealUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation-delay: var(--delay, 0s);
+    opacity: 0;
+    transform: translateY(100%);
+}
+
+@keyframes textRevealUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ═══════════════════ MAGNETIC BUTTON ═══════════════════ */
+.magnetic-btn {
+    position: relative;
+    transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.magnetic-btn::after {
+    content: '';
+    position: absolute;
+    inset: -20px;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    background: radial-gradient(circle at var(--x, 50%) var(--y, 50%),
+            rgba(168, 85, 247, 0.3) 0%,
+            transparent 60%);
+    pointer-events: none;
+}
+
+.magnetic-btn:hover::after {
+    opacity: 1;
+}
+
+/* ═══════════════════ RAINBOW BORDER ═══════════════════ */
+.rainbow-border {
+    position: relative;
+    z-index: 0;
+}
+
+.rainbow-border::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(90deg,
+            #ff0080, #ff8c00, #40e0d0, #ff0080);
+    background-size: 300% 100%;
+    border-radius: inherit;
+    z-index: -1;
+    animation: rainbowMove 3s linear infinite;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.rainbow-border:hover::before {
+    opacity: 1;
+}
+
+@keyframes rainbowMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 300% 50%;
+    }
+}
+
+/* ═══════════════════ LIQUID FILL EFFECT ═══════════════════ */
+.liquid-fill {
+    position: relative;
+    overflow: hidden;
+}
+
+.liquid-fill::before {
+    content: '';
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background: linear-gradient(180deg,
+            rgba(168, 85, 247, 0.3) 0%,
+            rgba(236, 72, 153, 0.2) 100%);
+    transition: bottom 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    pointer-events: none;
+}
+
+.liquid-fill:hover::before {
+    bottom: 0;
+}
+
+/* ═══════════════════ SPOTLIGHT EFFECT ═══════════════════ */
+.spotlight-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.spotlight {
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+            rgba(255, 255, 255, 0.05) 0%,
+            transparent 25%);
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}
+
+/* ═══════════════════ GLITCH EFFECT ═══════════════════ */
+.glitch-text {
+    position: relative;
+}
+
+.glitch-text::before,
+.glitch-text::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+}
+
+.glitch-text:hover::before {
+    animation: glitch-1 0.3s infinite;
+    color: #ff0080;
+    opacity: 0.8;
+}
+
+.glitch-text:hover::after {
+    animation: glitch-2 0.3s infinite;
+    color: #00ffff;
+    opacity: 0.8;
+}
+
+@keyframes glitch-1 {
+
+    0%,
+    100% {
+        transform: translate(0);
+    }
+
+    20% {
+        transform: translate(-3px, 3px);
+    }
+
+    40% {
+        transform: translate(-3px, -3px);
+    }
+
+    60% {
+        transform: translate(3px, 3px);
+    }
+
+    80% {
+        transform: translate(3px, -3px);
+    }
+}
+
+@keyframes glitch-2 {
+
+    0%,
+    100% {
+        transform: translate(0);
+    }
+
+    20% {
+        transform: translate(3px, -3px);
+    }
+
+    40% {
+        transform: translate(3px, 3px);
+    }
+
+    60% {
+        transform: translate(-3px, -3px);
+    }
+
+    80% {
+        transform: translate(-3px, 3px);
+    }
+}
+
+/* ═══════════════════ RIPPLE EFFECT ═══════════════════ */
+.ripple-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(0);
+    animation: rippleEffect 0.6s linear;
+    pointer-events: none;
+}
+
+@keyframes rippleEffect {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* ═══════════════════ ENHANCED SCROLLBAR ═══════════════════ */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #a855f7, #ec4899);
+    border-radius: 10px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #c084fc, #f472b6);
+    background-clip: padding-box;
+}
+
+/* ═══════════════════ ULTRA SMOOTH TRANSITIONS ═══════════════════ */
+* {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.ultra-smooth {
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ═══════════════════ ANIMATED UNDERLINE ═══════════════════ */
+.animated-underline {
+    position: relative;
+}
+
+.animated-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #a855f7, #ec4899);
+    transition: width 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.animated-underline:hover::after {
+    width: 100%;
+}

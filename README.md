@@ -4,7 +4,7 @@
 >
 > *Think deeper, code faster, and create freely with the world's top AI models in one futuristic neural interface.*
 
-![ALPHA AI Banner](ALPHA_AI_BRAND_LOGO.png)
+![ALPHA AI Banner](public/ALPHA_AI_BRAND_LOGO.png)
 
 <div align="center">
 

@@ -4,7 +4,7 @@ import { useEffect, useState, useRef } from 'react';
 import Header from '@/shared/components/Header';
 import ParticleBackground from '@/shared/components/ParticleBackground';
 import NeonButton from '@/shared/components/NeonButton';
-import { Zap, Shield, Cpu, Layers, User, Sparkles, ArrowRight, Github, Twitter, Linkedin, Heart, Star, Rocket, Globe, Lock, Infinity, ChevronRight, Command, Wand2, MessageSquare } from 'lucide-react';
+import { Zap, Shield, Cpu, Layers, User, Sparkles, ArrowRight, Github, Linkedin, Mail, Heart, Star, Rocket, Globe, Lock, Infinity, ChevronRight, Command, Wand2, MessageSquare } from 'lucide-react';
 import { llmModels } from '@/shared/lib/models';
 
 // Animated Counter Component
@@ -442,10 +442,14 @@ export default function Index() {
                                 The next generation of neural intelligence. Unifying the world's most powerful language models into one seamless experience.
                             </p>
                             <div className="flex gap-3">
-                                {[Github, Twitter, Linkedin].map((Icon, i) => (
-                                    <div key={i} className="group p-4 rounded-xl glass-premium hover:bg-white/10 cursor-pointer transition-all duration-300 hover:scale-110">
-                                        <Icon className="w-5 h-5 text-gray-500 group-hover:text-white transition-colors" />
-                                    </div>
+                                {[
+                                    { icon: Github, href: 'https://github.com/shaik-irfan-basha', label: 'GitHub' },
+                                    { icon: Linkedin, href: 'https://www.linkedin.com/in/shaik-irfan-basha', label: 'LinkedIn' },
+                                    { icon: Mail, href: 'mailto:muhammadirfanbasha@gmail.com', label: 'Email' },
+                                ].map((social, i) => (
+                                    <a key={i} href={social.href} target="_blank" rel="noopener noreferrer" aria-label={social.label} className="group p-4 rounded-xl glass-premium hover:bg-white/10 cursor-pointer transition-all duration-300 hover:scale-110">
+                                        <social.icon className="w-5 h-5 text-gray-500 group-hover:text-white transition-colors" />
+                                    </a>
                                 ))}
                             </div>
                         </div>

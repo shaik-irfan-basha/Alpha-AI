@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 import Header from '@/shared/components/Header';
 import Footer from '@/shared/components/Footer';
 import ParticleBackground from '@/shared/components/ParticleBackground';
-import { Mail, MessageSquare, MapPin, Send, Github, Linkedin, Twitter, Zap, Globe, Sparkles, ArrowRight, Radio, Satellite, Wifi, Signal, CheckCircle, Clock } from 'lucide-react';
+import { Mail, MessageSquare, MapPin, Send, Github, Linkedin, Zap, Globe, Sparkles, ArrowRight, Radio, Satellite, Wifi, Signal, CheckCircle, Clock } from 'lucide-react';
 import { useToast } from '@/shared/hooks/use-toast';
 
 // Glowing Input Component
@@ -113,7 +113,7 @@ export default function Contact() {
             subtitle: "Follow the architect's journey",
             content: null,
             socials: [
-                { icon: Linkedin, label: 'LinkedIn', href: 'https://linkedin.com/in/shaik-irfan-basha', color: 'hover:bg-[#0077b5]/20 hover:border-[#0077b5]/50' },
+                { icon: Linkedin, label: 'LinkedIn', href: 'https://www.linkedin.com/in/shaik-irfan-basha', color: 'hover:bg-[#0077b5]/20 hover:border-[#0077b5]/50' },
                 { icon: Github, label: 'GitHub', href: 'https://github.com/shaik-irfan-basha', color: 'hover:bg-white/20 hover:border-white/50' },
             ],
             gradient: 'from-blue-500 to-cyan-500',

@@ -44,7 +44,7 @@ export default function Footer() {
                                 <Github size={20} />
                             </a>
                             <a
-                                href="https://linkedin.com/in/shaik-irfan-basha"
+                                href="https://www.linkedin.com/in/shaik-irfan-basha"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="text-gray-400 hover:text-neon-green transition-colors"

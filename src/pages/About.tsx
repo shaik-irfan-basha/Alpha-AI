@@ -368,7 +368,7 @@ export default function About() {
                             {/* Enhanced Social Links */}
                             <div className="flex flex-wrap justify-center gap-4 mb-8">
                                 <a
-                                    href="https://linkedin.com/in/shaik-irfan-basha"
+                                    href="https://www.linkedin.com/in/shaik-irfan-basha"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center gap-3 px-8 py-4 rounded-2xl bg-[#0077b5]/20 border-2 border-[#0077b5]/40 text-[#0077b5] hover:bg-[#0077b5]/30 hover:border-[#0077b5]/60 hover:scale-105 transition-all duration-300 font-bold text-lg shadow-xl shadow-[#0077b5]/20"

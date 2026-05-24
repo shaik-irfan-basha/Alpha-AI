@@ -4,7 +4,7 @@
 >
 > *Think deeper, code faster, and create freely with the world's top AI models in one futuristic neural interface.*
 
-![ALPHA AI Banner](ALPHA_AI_BRAND_LOGO.png)
+![ALPHA AI Banner](public/ALPHA_AI_BRAND_LOGO.png)
 
 <div align="center">
 
@@ -255,7 +255,7 @@ Distributed under the **MIT License**. Open source and free forever.
 
 *   📧 **Comm Link**: [muhammadirfanbasha@gmail.com](mailto:muhammadirfanbasha@gmail.com)
 *   🐙 **GitHub**: [@shaik-irfan-basha](https://github.com/shaik-irfan-basha)
-*   💼 **LinkedIn**: [Shaik Irfan Basha](https://linkedin.com/in/shaik-irfan-basha)
+*   💼 **LinkedIn**: [Shaik Irfan Basha](https://www.linkedin.com/in/shaik-irfan-basha)
 
 ---
 
